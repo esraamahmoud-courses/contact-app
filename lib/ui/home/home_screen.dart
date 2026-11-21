@@ -1,7 +1,9 @@
 import 'package:contact_app/core/theme/app_colors.dart';
 import 'package:contact_app/core/theme/app_fonts.dart';
+import 'package:contact_app/core/theme/empty_list_animation.dart';
 import 'package:flutter/material.dart';
 import 'package:contact_app/ui/bottom_sheet/bottom_sheet_screen.dart';
+import 'package:lottie/lottie.dart';
 
 import '../../core/content/home_content.dart';
 import '../contact_screen/contact_card.dart';
@@ -81,7 +83,8 @@ class _HomeScreenState extends State<HomeScreen> {
                   child: Column(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      Image.asset("assets/images/empty_home.png"),
+                      // Image.asset("assets/images/empty_home.png"),
+                      Lottie.asset('assets/animations/list_animation.json'),
                       Text(
                         HomeContent.emptyContent,
                         style: titleLarge(weight: FontWeight.w500),
